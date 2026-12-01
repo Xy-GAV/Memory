@@ -6,7 +6,7 @@ let typeSpeed = 50;
 
 let ranInt = 1
 
-let ct1Text = [
+let pearl1Text = [
     " ",
     "Plush COTTON ASSUREDLY is soft beneath you. And the droning bleat of the creature sheared to make it buzzed rezonantly in your ear. Not that you heard it, really. Just a good imagination.",
     " ",
@@ -156,7 +156,7 @@ function typerep(Element){
 
 
 function nameTag(){
-    if(ct1Text[textCounter].includes("???")){
+    if(pearl1Text[textCounter].includes("???")){
 
         console.log("??? is talking");
         speaker = "???";
@@ -165,7 +165,7 @@ function nameTag(){
         console.log(speakerFull);
         textBox.style.filter = "blur(0px)"
     }
-    else if (ct1Text[textCounter].includes("HZY")){
+    else if (pearl1Text[textCounter].includes("HZY")){
 
         console.log("hazy text");
         speaker = "HZY";
@@ -174,7 +174,7 @@ function nameTag(){
         console.log(speakerFull);
         textBox.style.filter = "blur(2.3px)"
     }
-    else if (ct1Text[textCounter].includes("LvBlm")){
+    else if (pearl1Text[textCounter].includes("LvBlm")){
 
         console.log("Lavender is talking");
         speaker = "LvBlm";
@@ -198,8 +198,8 @@ function nameTag(){
 
 function cutscene1(){
     // $("#textBox").text("");
-    $("#textBox").text(ct1Text[textCounter].replace(speaker, ""));
+    $("#textBox").text(pearl1Text[textCounter].replace(speaker, ""));
     $("#nameTag").text(speakerFull)
 
-    //$("#textBox").text(ct1Text[textCounter]);
+    //$("#textBox").text(pearl1Text[textCounter]);
 }

@@ -1,11 +1,38 @@
+body{
+    background-image: url(Backgrounds/Pearl1.GIF);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+#textBoxContainer{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    justify-content: center;
+}
+
 #textBox{
-    width: 90vw;
-    background-color: gray;
+    width: fit-content;
+    background-color: transparent;
+    height: fit-content;
+    color: white;
+    font-size: 2rem;
+}
+
+#textBackround{
+    display: flex;
+    align-content: center;
+    justify-content: center;
+    width: 40vw;
     height: 20rem;
+    background: linear-gradient(180deg,rgba(0, 0, 0, 1) 51%, rgba(0, 61, 14, 0.81) 100%);
 }
 
 #nameTag{
-    width: 90vw;
-    background-color:gainsboro;
-    height: 1rem;
+    width: 10vw;
+    background-color:black;
+    height: 2rem;
+    color: white;
 }
