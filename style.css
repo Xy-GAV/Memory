@@ -1,5 +1,6 @@
 body{
     background-image: url(Backgrounds/Pearl1.GIF);
+    /* background-image: url(Backgrounds/Pearl1.jpg); */
     background-repeat: no-repeat;
     background-size: cover;
 }
@@ -11,24 +12,26 @@ body{
     flex-direction: column;
     align-content: center;
     justify-content: center;
+    flex-wrap: wrap;
 }
 
 #textBox{
     animation: tilt-n-move-shaking 2s infinite;
     animation-timing-function: linear;
-    width: 40vw;
+    width: 50vw;
     background-color: transparent;
     height: 20rem;
     color: white;
     font-size: 2rem;
+    padding: 20px;
 }
 
-#textBackround{
+#textBackground{
     z-index: 100;
     display: flex;
     align-content: center;
     justify-content: center;
-    width: 40vw;
+    width: 50vw;
     height: 20rem;
     background: #000000;
     background: linear-gradient(180deg,rgba(0, 0, 0, 1) 51%, rgba(0, 61, 14, 0.81) 100%);
@@ -37,9 +40,11 @@ body{
 }
 
 #nameTag{
-    width: 10vw;
+    padding: 10px;
+    font-size: 2rem;
+    width: 15vw;
     background-color:black;
-    height: 2rem;
+    height: 3rem;
     color: white;
 }
 
@@ -50,3 +55,35 @@ body{
   75% { transform: translate(-2px, 2px) rotate(-2deg); }
   100% { transform: translate(0, 0) rotate(0deg); }
 }
+
+.overlay-black{
+    position: absolute;
+    top: 0; left: 0;
+    height: 100vh;
+    width: 100vw;
+    z-index:10000000000000;
+    background-color:black;
+    animation-name:fadeIn;
+    animation-duration:1.5s;
+    animation-timing-function: ease-in;
+    animation-fill-mode: forwards;
+}
+
+@keyframes fadeIn{
+    0%{
+        opacity: 1;
+        z-index: 1000;
+    }
+    40%{
+        opacity: 1;
+        z-index: 1000;
+    }
+    99%{
+        opacity: 0;
+        z-index: 1000;
+    }
+    100%{
+        opacity: 0;
+        z-index: -1000;
+    }
+}  
