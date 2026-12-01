@@ -1,0 +1,11 @@
+#textBox{
+    width: 90vw;
+    background-color: gray;
+    height: 20rem;
+}
+
+#nameTag{
+    width: 90vw;
+    background-color:gainsboro;
+    height: 1rem;
+}
