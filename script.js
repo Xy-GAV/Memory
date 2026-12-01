@@ -10,10 +10,7 @@ let pearl1Text = [
     " ",
     "Plush COTTON ASSUREDLY is soft beneath you. And the droning bleat of the creature sheared to make it buzzed rezonantly in your ear. Not that you heard it, really. Just a good imagination.",
     " ",
-    "Compared to ̡̺̮̪͖̦̻̙̦̭̥̪̰̰̳̹̫n̶̨̢̢͖͔̦̼̱͓͓͚̻͖̱͈̦̲̼̙̹̭̠̉̔͜n̶n̸̈́͗̚̕ǹ̷̎̚ you're an utter joy.",
-
-
-
+    "HZY Compared to him/it/thing/them/god/god/everything you're an utter joy.",
     " ",
     "Hey.",
     " ",
@@ -41,7 +38,7 @@ let pearl1Text = [
     "You would not know the poem. Who the stars look up to when they plead for answers from the sky.",
     " ",
     "??? Certainly a theory.",
-    " ",
+    "??? ",
     "I'm being serious.",
     " ",
     "??? ...",
@@ -49,11 +46,27 @@ let pearl1Text = [
     " ",
     "I meant what I said. I said what I meant.",
     " ",
-    "There is a god for the gods. And it is cruel."
+    "There is a god for the gods. And it is cruel.",
+    " ",
+    "??? So you've given it a name?",
+    "???",
+    "I stared into the emptyness of consumption and made a statment to the sky. If I am real, you are too. It wasn't a reply per say, but a shudder in my bones, and people have burned worlds for less.",
+    " ",
+    "''No.''",
+    "??? No, you're not real, or 'no' they aren't?",
+    "???",
+    "No",
+    " ",
+    "??? Now you're being obtuse.",
+    "???",
+    "Nope. All your thing, hon.",
+    " ",
+
 
 ];
 
 let textCounter = 0;
+
 
 //----------------------------Variables----------------------------------------//
 
@@ -83,10 +96,10 @@ function randoFont(){
         textBox.style.fontFamily = "'Coral Pixels'"
     }
     else if (ranInt===2){
-        textBox.style.fontFamily = "'Rock 3D'"
+        textBox.style.fontFamily = "'Sankofa Display'"
     }
     else if(ranInt===3){
-        textBox.style.fontFamily = "'Rubik Pixels'"
+        textBox.style.fontFamily = "'Micro 5'"
     }
     else if(ranInt===4){
         textBox.style.fontFamily = "'Barrio'"
@@ -172,7 +185,7 @@ function nameTag(){
         
         speakerFull = "";
         console.log(speakerFull);
-        textBox.style.filter = "blur(2.3px)"
+        textBox.style.filter = "blur(3.5px)"
     }
     else if (pearl1Text[textCounter].includes("LvBlm")){
 

@@ -14,20 +14,26 @@ body{
 }
 
 #textBox{
-    width: fit-content;
+    animation: tilt-n-move-shaking 2s infinite;
+    animation-timing-function: linear;
+    width: 40vw;
     background-color: transparent;
-    height: fit-content;
+    height: 20rem;
     color: white;
     font-size: 2rem;
 }
 
 #textBackround{
+    z-index: 100;
     display: flex;
     align-content: center;
     justify-content: center;
     width: 40vw;
     height: 20rem;
+    background: #000000;
     background: linear-gradient(180deg,rgba(0, 0, 0, 1) 51%, rgba(0, 61, 14, 0.81) 100%);
+    border-color: white;
+    border: 10px;
 }
 
 #nameTag{
@@ -35,4 +41,12 @@ body{
     background-color:black;
     height: 2rem;
     color: white;
+}
+
+@keyframes tilt-n-move-shaking {
+  0% { transform: translate(0, 0) rotate(0deg); }
+  25% { transform: translate(2px, 2px) rotate(2deg); }
+  50% { transform: translate(0, 0) rotate(0eg); }
+  75% { transform: translate(-2px, 2px) rotate(-2deg); }
+  100% { transform: translate(0, 0) rotate(0deg); }
 }
